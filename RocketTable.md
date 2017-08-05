@@ -34,7 +34,9 @@ The main menu is situated at the top of the table. You can specify items in the 
 ```
 Separators can be created with empty objects in the array.
 
-Depending on the `this` context you want, you need to be careful with fat arrow functions `()=>{}`. If you are using RocketTable as a sub-component, bind the function link in the example.
+Depending on the `this` context you want, you need to be careful with fat arrow functions `()=>{}`. 
+
+If you are specifying the menu directly in `data`, it will be difficult to bind your current context, instead defined `mainMenu` as an array, and push the items from mounted OR specify mainMenu in `computed`. You can then bind as in the example.
 
 ## Row menu
 The row menu is situated with a ... menu to the right of each row.
