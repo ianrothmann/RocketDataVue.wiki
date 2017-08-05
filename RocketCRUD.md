@@ -26,6 +26,34 @@ RocketCRUD handles the entire CRUD sequence and has a vast array of properties a
 To understand list specific properties such as `title-field`, `sub-title-field` and `action-field`, please see `RocketList` docs.
 
 # Own properties
+```javascript
+            url : {
+              required : true,
+              type : String //RocketDataLaravel route
+            },
+            id : String, //The ID used for external refreshes (see rocket table docs)
+            title : String, 
+           displayType : {
+                type : String,
+                default : 'table' //table or list
+            },
+            canEdit : {
+                type : Boolean,
+                default : true
+            },
+            canView : {
+                type : Boolean,
+                default : true
+            },
+            canAdd : {
+                type : Boolean,
+                default : true
+            },
+            canDelete : {
+                type : Boolean,
+                default : true
+            },
+```
 
 # Property passed to sub-components
 You may specify many properties that will be passed to RocketForm, RocketView, RocketTable and RocketList. For more information on these, please see the respective documentation of each component.
