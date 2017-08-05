@@ -1,0 +1,46 @@
+RocketCRUD handles the entire CRUD sequence and has a vast array of properties and customizations available.
+
+# Basic usage
+
+## For a table based CRUD
+
+```javascript
+ <rocket-crud url="{{ route('rocketcrudtable.basic') }}" title="Employees">
+  </rocket-crud>
+```
+
+## For a list based CRUD
+
+```javascript
+  <rocket-crud url="{{ route('rocketcrudtable.basic') }}"
+               title="Employees"
+               display-type="list"
+               title-field="name"
+               sub-title-field="company"
+               action-field="created_at"
+  >
+
+  </rocket-crud>
+```
+
+To understand list specific properties such as `title-field`, `sub-title-field` and `action-field`, please see `RocketList` docs.
+
+# Own properties
+
+# Property passed to sub-components
+You may specify many properties that will be passed to RocketForm, RocketView, RocketTable and RocketList. For more information on these, please see the respective documentation of each component.
+
+```javascript
+            displayModifiers : Object, //Value modifiers passed to RocketTable or RocketList
+            displayFilters : Object, //Filters passed to RocketTable or RocketList
+            createModifiers : Object,
+            editModifiers : Object,
+            viewModifiers : Object,
+            createSlots : Array, //Slots passed to RocketForm during add
+            editSlots : Array, //Slots passed to RocketForm during edit
+            viewSlots : Array,//Slots passed to RocketForm during view
+```
+
+
+
+
