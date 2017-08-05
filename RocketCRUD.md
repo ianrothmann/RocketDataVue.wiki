@@ -61,10 +61,10 @@ You may specify many properties that will be passed to RocketForm, RocketView, R
 ```javascript
             displayModifiers : Object, //Value modifiers passed to RocketTable or RocketList
             displayFilters : Object, //Filters passed to RocketTable or RocketList
-            createModifiers : Object,
-            editModifiers : Object,
-            viewModifiers : Object,
-            createSlots : Array, //Slots passed to RocketForm during add
+            createModifiers : Object, //RocketForm modifiers passed to create
+            editModifiers : Object, //RocketForm modifiers passed to edit
+            viewModifiers : Object, //RocketForm modifiers passed to view
+            createSlots : Array, //Slots passed to RocketForm during create
             editSlots : Array, //Slots passed to RocketForm during edit
             viewSlots : Array,//Slots passed to RocketForm during view
 ```
