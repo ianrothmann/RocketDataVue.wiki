@@ -45,6 +45,11 @@ The row menu is situated with a ... menu to the right of each row.
  {
    label : 'Edit...',
    icon : 'mode_edit',
+   show : function(record,state){
+                          //record is the entire record as displayed by the table 
+                          //For info on state see below "Advanced Properties"
+                return true;
+           }.bind(this)
    closure : function(id,record,state){
                           //id is the value of the primary key. 
                           //record is the entire record as displayed by the table 
@@ -55,6 +60,8 @@ The row menu is situated with a ... menu to the right of each row.
 ]
 ```
 The function binding applies similar to `main-menu` described above.
+
+The show property is optional should be a closure returning a Boolean, whether the item should show or not.
 
 ## Value modifiers
 Specify a closure with the name of the column that you want to modify. You can then modify and return the value.
