@@ -83,7 +83,7 @@ filters:{
 ```
 
 # External Refresh
-To externally refresh the grid, you need to specify the `id` property. You may then call  `RocketEventHub.refresh('id');`
+To externally refresh the grid, you need to specify the `id` property. You may then call `this.$rocketData.refresh('id')` or `RocketEventHub.refresh('id');`
 
 # Advanced properties
 
