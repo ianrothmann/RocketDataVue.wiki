@@ -11,6 +11,7 @@ It could be initiated as follows:
      :filters="filters"
      :main-menu="mainMenu"
      :row-menu="rowMenu"
+     v-model="selected" :enable-selection="true"
      id="table1"
   >
   </rocket-data-table>
