@@ -14,6 +14,8 @@ It could be initiated as follows:
      v-model="selected" :enable-selection="true"
      id="table1"
   >
+        <v-icon slot="mainmenu">delete</v-icon>
+        <v-btn color="primary" dark slot="pager-actions">Add 7 employees</v-btn>
   </rocket-data-table>
 ```
 # Properties
