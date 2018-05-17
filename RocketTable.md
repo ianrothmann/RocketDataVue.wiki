@@ -100,7 +100,9 @@ The state typically looks like this:
 const state={
  pageNumber : 1,
  pageSize: 10,
- orderBy: [],
+ orderBy: [{
+                fieldId:'created_at',direction:'desc'
+            }],
  filters: {},
 };
 ```
